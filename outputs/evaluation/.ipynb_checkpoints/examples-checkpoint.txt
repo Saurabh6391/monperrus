@@ -1,0 +1,2252 @@
+================================================================================
+Example 1
+
+Prompt:
+Give three tips for staying healthy.
+
+Cosine Similarity: 0.838722
+MSE: 0.267760
+
+================================================================================
+Example 2
+
+Prompt:
+What are the three primary colors?
+
+Cosine Similarity: 0.920686
+MSE: 0.180513
+
+================================================================================
+Example 3
+
+Prompt:
+Render a 3D model of a house
+
+Cosine Similarity: 0.828455
+MSE: 0.382384
+
+================================================================================
+Example 4
+
+Prompt:
+Evaluate this sentence for spelling and grammar mistakes
+
+Cosine Similarity: 0.892091
+MSE: 0.193272
+
+================================================================================
+Example 5
+
+Prompt:
+Describe the function of a computer motherboard
+
+Cosine Similarity: 0.900165
+MSE: 0.171431
+
+================================================================================
+Example 6
+
+Prompt:
+Reverse engineer this code to create a new version
+
+Cosine Similarity: 0.890275
+MSE: 0.239171
+
+================================================================================
+Example 7
+
+Prompt:
+Who is the world's most famous painter?
+
+Cosine Similarity: 0.873320
+MSE: 0.258337
+
+================================================================================
+Example 8
+
+Prompt:
+Explain the concept of cogging torque.
+
+Cosine Similarity: 0.900570
+MSE: 0.135925
+
+================================================================================
+Example 9
+
+Prompt:
+Generate a list of adjectives that describe a person as brave.
+
+Cosine Similarity: 0.936289
+MSE: 0.098434
+
+================================================================================
+Example 10
+
+Prompt:
+Outline the consequences of deforestation.
+
+Cosine Similarity: 0.858310
+MSE: 0.177009
+
+================================================================================
+Example 11
+
+Prompt:
+Generate a poem that expresses joy.
+
+Cosine Similarity: 0.911843
+MSE: 0.148574
+
+================================================================================
+Example 12
+
+Prompt:
+Convert the given equation into an algebraic expression.
+
+Cosine Similarity: 0.932784
+MSE: 0.168103
+
+================================================================================
+Example 13
+
+Prompt:
+Summarize the given passage.
+
+Cosine Similarity: 0.952660
+MSE: 0.092018
+
+================================================================================
+Example 14
+
+Prompt:
+Extract the facts from the paragraph.
+
+Cosine Similarity: 0.910996
+MSE: 0.178642
+
+================================================================================
+Example 15
+
+Prompt:
+Provide one example for a cultural practice.
+
+Cosine Similarity: 0.928640
+MSE: 0.142539
+
+================================================================================
+Example 16
+
+Prompt:
+Given a set of numbers, find the maximum value.
+
+Cosine Similarity: 0.953402
+MSE: 0.110569
+
+================================================================================
+Example 17
+
+Prompt:
+Transform the following sentence into the passive voice
+
+Cosine Similarity: 0.942478
+MSE: 0.113940
+
+================================================================================
+Example 18
+
+Prompt:
+Create a dialog between two people who are discussing a scientific phenomenon
+
+Cosine Similarity: 0.898217
+MSE: 0.181722
+
+================================================================================
+Example 19
+
+Prompt:
+Describe the following person
+
+Cosine Similarity: 0.946415
+MSE: 0.107597
+
+================================================================================
+Example 20
+
+Prompt:
+Construct a mathematical problem with the following numbers
+
+Cosine Similarity: 0.880736
+MSE: 0.245277
+
+================================================================================
+Example 21
+
+Prompt:
+Explain the concept of a bubble sort algorithm to a non-technical audience.
+
+Cosine Similarity: 0.878087
+MSE: 0.161173
+
+================================================================================
+Example 22
+
+Prompt:
+Classify the following incident as a breach of protocol. Output 1 for breach, and 0 for no breach.
+
+Cosine Similarity: 0.885912
+MSE: 0.184082
+
+================================================================================
+Example 23
+
+Prompt:
+Create a Twitter post to promote your new product.
+
+Cosine Similarity: 0.936471
+MSE: 0.140961
+
+================================================================================
+Example 24
+
+Prompt:
+Given the following input, classify the verb as transitive or intransitive.
+
+Cosine Similarity: 0.900523
+MSE: 0.161227
+
+================================================================================
+Example 25
+
+Prompt:
+Explain what an API is.
+
+Cosine Similarity: 0.931516
+MSE: 0.126433
+
+================================================================================
+Example 26
+
+Prompt:
+Compute the area of a rectangle with length 10cm and width 5cm.
+
+Cosine Similarity: 0.962816
+MSE: 0.083676
+
+================================================================================
+Example 27
+
+Prompt:
+Create a web page about robotics.
+
+Cosine Similarity: 0.929130
+MSE: 0.147838
+
+================================================================================
+Example 28
+
+Prompt:
+What is the most commonly shared type of content on social media?
+
+Cosine Similarity: 0.908508
+MSE: 0.182542
+
+================================================================================
+Example 29
+
+Prompt:
+Identify the incorrect word and suggest a better version.
+
+Cosine Similarity: 0.910022
+MSE: 0.184087
+
+================================================================================
+Example 30
+
+Prompt:
+Rewrite this sentence using the third person point of view.
+
+Cosine Similarity: 0.928137
+MSE: 0.169037
+
+================================================================================
+Example 31
+
+Prompt:
+Identify the language used in the given sentence.
+
+Cosine Similarity: 0.950297
+MSE: 0.110798
+
+================================================================================
+Example 32
+
+Prompt:
+Generate a summary of the given article.
+
+Cosine Similarity: 0.964701
+MSE: 0.075349
+
+================================================================================
+Example 33
+
+Prompt:
+Generate a creative birthday wish for a friend.
+
+Cosine Similarity: 0.900221
+MSE: 0.163596
+
+================================================================================
+Example 34
+
+Prompt:
+Make the second sentence shorter.
+
+Cosine Similarity: 0.920747
+MSE: 0.178681
+
+================================================================================
+Example 35
+
+Prompt:
+Search the web and find the title of the longest novel.
+
+Cosine Similarity: 0.916073
+MSE: 0.189833
+
+================================================================================
+Example 36
+
+Prompt:
+Change the following sentence from the singular form to the plural form.
+
+Cosine Similarity: 0.934675
+MSE: 0.157441
+
+================================================================================
+Example 37
+
+Prompt:
+Find the cutoff score for successful completion of the exam
+
+Cosine Similarity: 0.919809
+MSE: 0.177700
+
+================================================================================
+Example 38
+
+Prompt:
+Generate a topic sentence to introduce the following text.
+
+Cosine Similarity: 0.942912
+MSE: 0.120644
+
+================================================================================
+Example 39
+
+Prompt:
+Design an algorithm to find the maximum profit of a stock buy and sell?
+
+Cosine Similarity: 0.885694
+MSE: 0.196787
+
+================================================================================
+Example 40
+
+Prompt:
+Given two strings, check whether one string is a rotation of another?
+
+Cosine Similarity: 0.886062
+MSE: 0.244046
+
+================================================================================
+Example 41
+
+Prompt:
+Create a timeline describing the history of the internet
+
+Cosine Similarity: 0.913747
+MSE: 0.174605
+
+================================================================================
+Example 42
+
+Prompt:
+Paraphrase the following sentence
+
+Cosine Similarity: 0.881347
+MSE: 0.214866
+
+================================================================================
+Example 43
+
+Prompt:
+Create a survey question to measure customer satisfaction
+
+Cosine Similarity: 0.882289
+MSE: 0.246718
+
+================================================================================
+Example 44
+
+Prompt:
+Create a list of 10 different animals
+
+Cosine Similarity: 0.936681
+MSE: 0.132063
+
+================================================================================
+Example 45
+
+Prompt:
+Convert the given sentence into active voice.
+
+Cosine Similarity: 0.955615
+MSE: 0.099847
+
+================================================================================
+Example 46
+
+Prompt:
+Explain why a given topic is important.
+
+Cosine Similarity: 0.936545
+MSE: 0.112971
+
+================================================================================
+Example 47
+
+Prompt:
+Generate a list of questions related to a given topic.
+
+Cosine Similarity: 0.956427
+MSE: 0.089999
+
+================================================================================
+Example 48
+
+Prompt:
+Create a slogan for a given product.
+
+Cosine Similarity: 0.941565
+MSE: 0.112385
+
+================================================================================
+Example 49
+
+Prompt:
+Correct the grammatical errors in the sentence.
+
+Cosine Similarity: 0.914203
+MSE: 0.181041
+
+================================================================================
+Example 50
+
+Prompt:
+Identify the type of the relationship between the two words in the sentence.
+
+Cosine Similarity: 0.956188
+MSE: 0.103790
+
+================================================================================
+Example 51
+
+Prompt:
+What geometric shape has 5 sides and 5 angles?
+
+Cosine Similarity: 0.846363
+MSE: 0.321319
+
+================================================================================
+Example 52
+
+Prompt:
+Generate a pitch for a new and original product.
+
+Cosine Similarity: 0.925514
+MSE: 0.144416
+
+================================================================================
+Example 53
+
+Prompt:
+Create a list of items for a picnic.
+
+Cosine Similarity: 0.939571
+MSE: 0.122364
+
+================================================================================
+Example 54
+
+Prompt:
+Find the lowest common multiple of two numbers.
+
+Cosine Similarity: 0.927998
+MSE: 0.161715
+
+================================================================================
+Example 55
+
+Prompt:
+Generate a sentence that follows the structure of: "All ____ is based on/with _____"
+
+Cosine Similarity: 0.895880
+MSE: 0.147663
+
+================================================================================
+Example 56
+
+Prompt:
+Describe the principle of the Law of Supply.
+
+Cosine Similarity: 0.867339
+MSE: 0.192131
+
+================================================================================
+Example 57
+
+Prompt:
+Name three fruits that are rich in Vitamin C.
+
+Cosine Similarity: 0.832992
+MSE: 0.257258
+
+================================================================================
+Example 58
+
+Prompt:
+Translate this sentence from French to English.
+
+Cosine Similarity: 0.925262
+MSE: 0.168796
+
+================================================================================
+Example 59
+
+Prompt:
+Sort the following list in alphabetical order.
+
+Cosine Similarity: 0.907754
+MSE: 0.228842
+
+================================================================================
+Example 60
+
+Prompt:
+What is a trade deficit?
+
+Cosine Similarity: 0.846319
+MSE: 0.223746
+
+================================================================================
+Example 61
+
+Prompt:
+Name something you can do with paper.
+
+Cosine Similarity: 0.906506
+MSE: 0.189900
+
+================================================================================
+Example 62
+
+Prompt:
+Construct a sentence using the phrase "every day".
+
+Cosine Similarity: 0.934098
+MSE: 0.091744
+
+================================================================================
+Example 63
+
+Prompt:
+Name a natural process which occurs in food preservation.
+
+Cosine Similarity: 0.893952
+MSE: 0.187733
+
+================================================================================
+Example 64
+
+Prompt:
+Supply a phrase to complete this proverb: "It's better to be safe than ____."
+
+Cosine Similarity: 0.887608
+MSE: 0.155475
+
+================================================================================
+Example 65
+
+Prompt:
+Analyze the historical significance of the Stonewall Uprising.
+
+Cosine Similarity: 0.867460
+MSE: 0.177999
+
+================================================================================
+Example 66
+
+Prompt:
+Create a sentence that employs a figure of speech.
+
+Cosine Similarity: 0.892765
+MSE: 0.166134
+
+================================================================================
+Example 67
+
+Prompt:
+Write a 250 word essay about Coral Reef Conservation
+
+Cosine Similarity: 0.891779
+MSE: 0.142355
+
+================================================================================
+Example 68
+
+Prompt:
+Compose a haiku about cats
+
+Cosine Similarity: 0.892931
+MSE: 0.139161
+
+================================================================================
+Example 69
+
+Prompt:
+Explain the difference between a personal computer and a server
+
+Cosine Similarity: 0.892247
+MSE: 0.200544
+
+================================================================================
+Example 70
+
+Prompt:
+What is the main purpose of blockchain technology?
+
+Cosine Similarity: 0.930568
+MSE: 0.134880
+
+================================================================================
+Example 71
+
+Prompt:
+Reword the following sentence to the past tense.
+
+Cosine Similarity: 0.926428
+MSE: 0.128025
+
+================================================================================
+Example 72
+
+Prompt:
+Summarize the following passage in less than 50 words.
+
+Cosine Similarity: 0.951076
+MSE: 0.082317
+
+================================================================================
+Example 73
+
+Prompt:
+Suggest a suitable card game for a birthday party with 10 year old kids.
+
+Cosine Similarity: 0.881358
+MSE: 0.224981
+
+================================================================================
+Example 74
+
+Prompt:
+Translate the following sentence from English to French.
+
+Cosine Similarity: 0.959866
+MSE: 0.096889
+
+================================================================================
+Example 75
+
+Prompt:
+Write a review for the following movie.
+
+Cosine Similarity: 0.955783
+MSE: 0.116596
+
+================================================================================
+Example 76
+
+Prompt:
+Identify the main character in the following story.
+
+Cosine Similarity: 0.957966
+MSE: 0.093731
+
+================================================================================
+Example 77
+
+Prompt:
+Translate the given phrase from French to English.
+
+Cosine Similarity: 0.961445
+MSE: 0.094028
+
+================================================================================
+Example 78
+
+Prompt:
+Create a haiku poetry with the given theme.
+
+Cosine Similarity: 0.922531
+MSE: 0.174763
+
+================================================================================
+Example 79
+
+Prompt:
+List five factors that lead to global warming.
+
+Cosine Similarity: 0.902973
+MSE: 0.169365
+
+================================================================================
+Example 80
+
+Prompt:
+Name 5 invasive species.
+
+Cosine Similarity: 0.909689
+MSE: 0.194416
+
+================================================================================
+Example 81
+
+Prompt:
+Suggest five strategies for self-motivation.
+
+Cosine Similarity: 0.852289
+MSE: 0.172249
+
+================================================================================
+Example 82
+
+Prompt:
+Name five characteristics of a typical resume.
+
+Cosine Similarity: 0.925349
+MSE: 0.143615
+
+================================================================================
+Example 83
+
+Prompt:
+Select the best prediction from the sentences below given the input "My vacation is in ________."
+
+Cosine Similarity: 0.907847
+MSE: 0.152887
+
+================================================================================
+Example 84
+
+Prompt:
+Describe the effects of climate change.
+
+Cosine Similarity: 0.932014
+MSE: 0.116351
+
+================================================================================
+Example 85
+
+Prompt:
+Explain the difference between HTML and CSS.
+
+Cosine Similarity: 0.909840
+MSE: 0.168067
+
+================================================================================
+Example 86
+
+Prompt:
+Generate a tweet about a new product
+
+Cosine Similarity: 0.929298
+MSE: 0.125176
+
+================================================================================
+Example 87
+
+Prompt:
+Explain the role of a computer scientist in the modern world.
+
+Cosine Similarity: 0.918003
+MSE: 0.142427
+
+================================================================================
+Example 88
+
+Prompt:
+Describe the importance of renewable energy
+
+Cosine Similarity: 0.895413
+MSE: 0.174997
+
+================================================================================
+Example 89
+
+Prompt:
+Explain what the article is about in 1 to 2 sentences.
+
+Cosine Similarity: 0.920071
+MSE: 0.135793
+
+================================================================================
+Example 90
+
+Prompt:
+Find the three least common values in the given list.
+
+Cosine Similarity: 0.944015
+MSE: 0.129929
+
+================================================================================
+Example 91
+
+Prompt:
+Compile a list of five items that would help someone go camping.
+
+Cosine Similarity: 0.906211
+MSE: 0.141602
+
+================================================================================
+Example 92
+
+Prompt:
+Correct any spelling or grammar mistakes in the given sentence.
+
+Cosine Similarity: 0.874557
+MSE: 0.271613
+
+================================================================================
+Example 93
+
+Prompt:
+Rewrite the following sentence for clarity.
+
+Cosine Similarity: 0.942161
+MSE: 0.114644
+
+================================================================================
+Example 94
+
+Prompt:
+Change this sentence to make it a question.
+
+Cosine Similarity: 0.934569
+MSE: 0.152079
+
+================================================================================
+Example 95
+
+Prompt:
+Suggest two ways to increase the reach of a blog.
+
+Cosine Similarity: 0.923280
+MSE: 0.127919
+
+================================================================================
+Example 96
+
+Prompt:
+Name three natural elements.
+
+Cosine Similarity: 0.919033
+MSE: 0.154873
+
+================================================================================
+Example 97
+
+Prompt:
+Calculate the area of a right triangle with base length of 5 cm and height of 3 cm.
+
+Cosine Similarity: 0.965264
+MSE: 0.088974
+
+================================================================================
+Example 98
+
+Prompt:
+Identify the continents with the most carnivores.
+
+Cosine Similarity: 0.855175
+MSE: 0.205103
+
+================================================================================
+Example 99
+
+Prompt:
+Come up with a social media campaign slogan.
+
+Cosine Similarity: 0.910140
+MSE: 0.171634
+
+================================================================================
+Example 100
+
+Prompt:
+Compose a haiku with the provided subject.
+
+Cosine Similarity: 0.909781
+MSE: 0.158462
+
+================================================================================
+Example 101
+
+Prompt:
+Come up with a creative tagline for a beauty product.
+
+Cosine Similarity: 0.955079
+MSE: 0.090212
+
+================================================================================
+Example 102
+
+Prompt:
+Describe how quantum computers work.
+
+Cosine Similarity: 0.898659
+MSE: 0.155754
+
+================================================================================
+Example 103
+
+Prompt:
+Create an example of alliteration.
+
+Cosine Similarity: 0.924491
+MSE: 0.152018
+
+================================================================================
+Example 104
+
+Prompt:
+Classify the following words by their grammatical categories: walk, interesting, quickly
+
+Cosine Similarity: 0.911679
+MSE: 0.134017
+
+================================================================================
+Example 105
+
+Prompt:
+Create a funny one-liner.
+
+Cosine Similarity: 0.878920
+MSE: 0.223566
+
+================================================================================
+Example 106
+
+Prompt:
+Generate a list of fashion trends for Spring 2021.
+
+Cosine Similarity: 0.874580
+MSE: 0.178880
+
+================================================================================
+Example 107
+
+Prompt:
+How does the internet of things (IoT) work?
+
+Cosine Similarity: 0.805180
+MSE: 0.274626
+
+================================================================================
+Example 108
+
+Prompt:
+Give me an example of a conflict resolution technique.
+
+Cosine Similarity: 0.933070
+MSE: 0.145501
+
+================================================================================
+Example 109
+
+Prompt:
+Split the following sentence into two separate sentences.
+
+Cosine Similarity: 0.884270
+MSE: 0.251310
+
+================================================================================
+Example 110
+
+Prompt:
+Classify the following sentence as positive, negative, or neutral.
+
+Cosine Similarity: 0.945446
+MSE: 0.116294
+
+================================================================================
+Example 111
+
+Prompt:
+Describe the physical features of a tiger.
+
+Cosine Similarity: 0.918512
+MSE: 0.114582
+
+================================================================================
+Example 112
+
+Prompt:
+Summarize the argument in the text.
+
+Cosine Similarity: 0.926354
+MSE: 0.145920
+
+================================================================================
+Example 113
+
+Prompt:
+List the benefits of Amazon Web Services.
+
+Cosine Similarity: 0.893908
+MSE: 0.199096
+
+================================================================================
+Example 114
+
+Prompt:
+Generate a limerick poem about a lemur.
+
+Cosine Similarity: 0.907566
+MSE: 0.134817
+
+================================================================================
+Example 115
+
+Prompt:
+Brainstorm creative ideas for designing a conference room.
+
+Cosine Similarity: 0.898861
+MSE: 0.183611
+
+================================================================================
+Example 116
+
+Prompt:
+Calculate the area of a square with the sides of 10cm.
+
+Cosine Similarity: 0.961816
+MSE: 0.089047
+
+================================================================================
+Example 117
+
+Prompt:
+Come up with a slogan to describe a new lipstick product.
+
+Cosine Similarity: 0.928232
+MSE: 0.120205
+
+================================================================================
+Example 118
+
+Prompt:
+Describe how a Docker container works.
+
+Cosine Similarity: 0.890910
+MSE: 0.160122
+
+================================================================================
+Example 119
+
+Prompt:
+Compare and contrast two types of computer networks.
+
+Cosine Similarity: 0.941307
+MSE: 0.123072
+
+================================================================================
+Example 120
+
+Prompt:
+Describe how machine learning can be used to automate mundane tasks.
+
+Cosine Similarity: 0.909753
+MSE: 0.121856
+
+================================================================================
+Example 121
+
+Prompt:
+Compose a simple melody for the following lyrics.
+
+Cosine Similarity: 0.865583
+MSE: 0.228485
+
+================================================================================
+Example 122
+
+Prompt:
+Suggest an alternative to the following sentence.
+
+Cosine Similarity: 0.949032
+MSE: 0.106522
+
+================================================================================
+Example 123
+
+Prompt:
+Generate three different ways to greet the user.
+
+Cosine Similarity: 0.907043
+MSE: 0.152401
+
+================================================================================
+Example 124
+
+Prompt:
+Name one way to start a conversation with someone you don't know.
+
+Cosine Similarity: 0.885368
+MSE: 0.196277
+
+================================================================================
+Example 125
+
+Prompt:
+Sort the following items into two categories.
+
+Cosine Similarity: 0.913052
+MSE: 0.212811
+
+================================================================================
+Example 126
+
+Prompt:
+Rewrite the following sentence with more accurate grammar.
+
+Cosine Similarity: 0.965403
+MSE: 0.080572
+
+================================================================================
+Example 127
+
+Prompt:
+Re-write this sentence using an active voice.
+
+Cosine Similarity: 0.943331
+MSE: 0.102401
+
+================================================================================
+Example 128
+
+Prompt:
+Check if the following phrase is a well-formed formula
+
+Cosine Similarity: 0.880192
+MSE: 0.236228
+
+================================================================================
+Example 129
+
+Prompt:
+Create a listicle using the given data.
+
+Cosine Similarity: 0.902755
+MSE: 0.232164
+
+================================================================================
+Example 130
+
+Prompt:
+Answer this math problem.
+
+Cosine Similarity: 0.896524
+MSE: 0.276682
+
+================================================================================
+Example 131
+
+Prompt:
+Provide 3 practice questions for multiplication
+
+Cosine Similarity: 0.871071
+MSE: 0.236649
+
+================================================================================
+Example 132
+
+Prompt:
+Provide an example of an antonym for the word “happy”
+
+Cosine Similarity: 0.926376
+MSE: 0.107395
+
+================================================================================
+Example 133
+
+Prompt:
+Find the temperature of boiling water at sea level.
+
+Cosine Similarity: 0.855166
+MSE: 0.287686
+
+================================================================================
+Example 134
+
+Prompt:
+Outline the events of the following movie: The Great Gatsby.
+
+Cosine Similarity: 0.892436
+MSE: 0.163477
+
+================================================================================
+Example 135
+
+Prompt:
+Describe a tool used for debugging a program.
+
+Cosine Similarity: 0.920697
+MSE: 0.143979
+
+================================================================================
+Example 136
+
+Prompt:
+Edit the following sentence to eliminate any grammar errors: They tried to fix the car all day.
+
+Cosine Similarity: 0.933649
+MSE: 0.123391
+
+================================================================================
+Example 137
+
+Prompt:
+Write a definition for the word "meander".
+
+Cosine Similarity: 0.936165
+MSE: 0.094730
+
+================================================================================
+Example 138
+
+Prompt:
+Determine a price point for the item.
+
+Cosine Similarity: 0.903072
+MSE: 0.179716
+
+================================================================================
+Example 139
+
+Prompt:
+Name 4 different types of art
+
+Cosine Similarity: 0.931402
+MSE: 0.155368
+
+================================================================================
+Example 140
+
+Prompt:
+What is the history of the Tour de France?
+
+Cosine Similarity: 0.907018
+MSE: 0.177672
+
+================================================================================
+Example 141
+
+Prompt:
+How can analytics be used in sports?
+
+Cosine Similarity: 0.905107
+MSE: 0.163840
+
+================================================================================
+Example 142
+
+Prompt:
+Write a paragraph describing a sporting event
+
+Cosine Similarity: 0.897997
+MSE: 0.201199
+
+================================================================================
+Example 143
+
+Prompt:
+Describe how technology has changed the way we work.
+
+Cosine Similarity: 0.892260
+MSE: 0.174993
+
+================================================================================
+Example 144
+
+Prompt:
+Generate a valid opening statement for a speech about the importance of voting.
+
+Cosine Similarity: 0.919090
+MSE: 0.140106
+
+================================================================================
+Example 145
+
+Prompt:
+Generate a question based on the following input.
+
+Cosine Similarity: 0.947013
+MSE: 0.117861
+
+================================================================================
+Example 146
+
+Prompt:
+Given a person's name, provide their job title
+
+Cosine Similarity: 0.888589
+MSE: 0.235937
+
+================================================================================
+Example 147
+
+Prompt:
+Rewrite the following sentence by replacing all the words with synonyms to make the sentence clearer.
+
+Cosine Similarity: 0.944385
+MSE: 0.115448
+
+================================================================================
+Example 148
+
+Prompt:
+Read the following story and decide if it is fiction or non-fiction.
+
+Cosine Similarity: 0.869716
+MSE: 0.226138
+
+================================================================================
+Example 149
+
+Prompt:
+Suggest a title for the following blog post.
+
+Cosine Similarity: 0.954900
+MSE: 0.102885
+
+================================================================================
+Example 150
+
+Prompt:
+Rewrite this sentence by removing the cliche.
+
+Cosine Similarity: 0.937507
+MSE: 0.142639
+
+================================================================================
+Example 151
+
+Prompt:
+Explain the meaning of the phrase "actions speak louder than words".
+
+Cosine Similarity: 0.872606
+MSE: 0.162489
+
+================================================================================
+Example 152
+
+Prompt:
+Brainstorm some ideas for a fictional novel.
+
+Cosine Similarity: 0.909449
+MSE: 0.146962
+
+================================================================================
+Example 153
+
+Prompt:
+Generate a suitable slogan for the following company
+
+Cosine Similarity: 0.941608
+MSE: 0.108579
+
+================================================================================
+Example 154
+
+Prompt:
+Categorize the following tweet content
+
+Cosine Similarity: 0.908870
+MSE: 0.163044
+
+================================================================================
+Example 155
+
+Prompt:
+Generate a metaphor that describes the situation.
+
+Cosine Similarity: 0.917296
+MSE: 0.116859
+
+================================================================================
+Example 156
+
+Prompt:
+Calculate the volume of a cylinder with a radius of 10 cm and a height of 5 cm.
+
+Cosine Similarity: 0.928406
+MSE: 0.167958
+
+================================================================================
+Example 157
+
+Prompt:
+Construct a list containing at least ten items.
+
+Cosine Similarity: 0.908252
+MSE: 0.163836
+
+================================================================================
+Example 158
+
+Prompt:
+Change the underlined word to make the sentence correct.
+
+Cosine Similarity: 0.932807
+MSE: 0.147768
+
+================================================================================
+Example 159
+
+Prompt:
+Make a list of the eight planets in our solar system
+
+Cosine Similarity: 0.888238
+MSE: 0.212857
+
+================================================================================
+Example 160
+
+Prompt:
+Generate an analysis of the book To Kill a Mockingbird
+
+Cosine Similarity: 0.880440
+MSE: 0.164468
+
+================================================================================
+Example 161
+
+Prompt:
+Create a new Twitter profile for a medical doctor.
+
+Cosine Similarity: 0.934811
+MSE: 0.148999
+
+================================================================================
+Example 162
+
+Prompt:
+Suggest an effective marketing strategy for a TV show.
+
+Cosine Similarity: 0.945212
+MSE: 0.097200
+
+================================================================================
+Example 163
+
+Prompt:
+Create a chart displaying the following data.
+
+Cosine Similarity: 0.908952
+MSE: 0.212998
+
+================================================================================
+Example 164
+
+Prompt:
+Describe the difference between plagiarism and copyright infringement.
+
+Cosine Similarity: 0.820125
+MSE: 0.214324
+
+================================================================================
+Example 165
+
+Prompt:
+Create a story about a parrot.
+
+Cosine Similarity: 0.928597
+MSE: 0.119036
+
+================================================================================
+Example 166
+
+Prompt:
+Generate a narrative for describing the following event.
+
+Cosine Similarity: 0.952278
+MSE: 0.089184
+
+================================================================================
+Example 167
+
+Prompt:
+Present an argument for why writing a cover letter is important.
+
+Cosine Similarity: 0.901498
+MSE: 0.160630
+
+================================================================================
+Example 168
+
+Prompt:
+Propose a strategy to build an effective landing page.
+
+Cosine Similarity: 0.921887
+MSE: 0.148924
+
+================================================================================
+Example 169
+
+Prompt:
+Summarize the ethical implications of using facial recognition technology.
+
+Cosine Similarity: 0.846172
+MSE: 0.174001
+
+================================================================================
+Example 170
+
+Prompt:
+Based on the following passage, determine the author’s attitude towards the idea that speed is the most important factor in production
+
+Cosine Similarity: 0.907482
+MSE: 0.158598
+
+================================================================================
+Example 171
+
+Prompt:
+Explain the physics concept of projectile motion.
+
+Cosine Similarity: 0.924038
+MSE: 0.140151
+
+================================================================================
+Example 172
+
+Prompt:
+Write a function to convert Fahrenheit to Celsius
+
+Cosine Similarity: 0.869541
+MSE: 0.205258
+
+================================================================================
+Example 173
+
+Prompt:
+Compute the median age of the given list of ages.
+
+Cosine Similarity: 0.905616
+MSE: 0.193103
+
+================================================================================
+Example 174
+
+Prompt:
+Convert the given time (in minutes) to hours and minutes.
+
+Cosine Similarity: 0.884186
+MSE: 0.283564
+
+================================================================================
+Example 175
+
+Prompt:
+Create a 5-item shopping list for a healthy breakfast.
+
+Cosine Similarity: 0.903303
+MSE: 0.148137
+
+================================================================================
+Example 176
+
+Prompt:
+What is the formula for calculating the area of a triangle?
+
+Cosine Similarity: 0.950464
+MSE: 0.108684
+
+================================================================================
+Example 177
+
+Prompt:
+Name two advantages of using a distributed database.
+
+Cosine Similarity: 0.909166
+MSE: 0.167724
+
+================================================================================
+Example 178
+
+Prompt:
+Describe a situation where a chatbot would be more useful than a human assistant.
+
+Cosine Similarity: 0.895279
+MSE: 0.168039
+
+================================================================================
+Example 179
+
+Prompt:
+Determine the median of the following group of numbers:
+
+Cosine Similarity: 0.907490
+MSE: 0.207493
+
+================================================================================
+Example 180
+
+Prompt:
+Tell me about the seasons in the temperate forest biome.
+
+Cosine Similarity: 0.893464
+MSE: 0.231120
+
+================================================================================
+Example 181
+
+Prompt:
+Suggest how to improve the execution of a program given the demo results.
+
+Cosine Similarity: 0.915080
+MSE: 0.153899
+
+================================================================================
+Example 182
+
+Prompt:
+Generate a paragraph based on the given information.
+
+Cosine Similarity: 0.946078
+MSE: 0.114067
+
+================================================================================
+Example 183
+
+Prompt:
+Generate a pseudocode for sorting an array.
+
+Cosine Similarity: 0.936866
+MSE: 0.122690
+
+================================================================================
+Example 184
+
+Prompt:
+Ask the assistant to book a flight from Boston to Miami for June 9th.
+
+Cosine Similarity: 0.837133
+MSE: 0.317681
+
+================================================================================
+Example 185
+
+Prompt:
+Delete the paragraph from this 1000-word article that does not belong.
+
+Cosine Similarity: 0.895845
+MSE: 0.210775
+
+================================================================================
+Example 186
+
+Prompt:
+Define what a neural network is.
+
+Cosine Similarity: 0.905233
+MSE: 0.185205
+
+================================================================================
+Example 187
+
+Prompt:
+Provide 3 potential solutions to reduce the amount of plastic waste.
+
+Cosine Similarity: 0.887228
+MSE: 0.179885
+
+================================================================================
+Example 188
+
+Prompt:
+Suggest a snack that you can make in under 5 minutes.
+
+Cosine Similarity: 0.871597
+MSE: 0.190491
+
+================================================================================
+Example 189
+
+Prompt:
+Describe a process of cleaning silverware.
+
+Cosine Similarity: 0.899653
+MSE: 0.169384
+
+================================================================================
+Example 190
+
+Prompt:
+Give a possible explanation for recent declines in pollinator populations.
+
+Cosine Similarity: 0.863630
+MSE: 0.194493
+
+================================================================================
+Example 191
+
+Prompt:
+Identify what type of sentence this is: My dog is cuddly and cute.
+
+Cosine Similarity: 0.865259
+MSE: 0.198739
+
+================================================================================
+Example 192
+
+Prompt:
+Rewrite the following sentence using a synonym for the word "impact": The impact of the pandemic has been devastating.
+
+Cosine Similarity: 0.899087
+MSE: 0.120064
+
+================================================================================
+Example 193
+
+Prompt:
+What grade did you get in your English class?
+
+Cosine Similarity: 0.842831
+MSE: 0.345797
+
+================================================================================
+Example 194
+
+Prompt:
+Combine the given sentences into one sentence.
+
+Cosine Similarity: 0.908565
+MSE: 0.179629
+
+================================================================================
+Example 195
+
+Prompt:
+Translate the given sentence into English.
+
+Cosine Similarity: 0.966442
+MSE: 0.076809
+
+================================================================================
+Example 196
+
+Prompt:
+Develop a web page for a business to increase customer engagement.
+
+Cosine Similarity: 0.917246
+MSE: 0.152891
+
+================================================================================
+Example 197
+
+Prompt:
+Develop a pitch for a new technology product that can measure access to healthcare.
+
+Cosine Similarity: 0.910290
+MSE: 0.158231
+
+================================================================================
+Example 198
+
+Prompt:
+Create a list of tips to help someone who is new to blogging.
+
+Cosine Similarity: 0.898593
+MSE: 0.184936
+
+================================================================================
+Example 199
+
+Prompt:
+What is the title of the novel mentioned in the text?
+
+Cosine Similarity: 0.941243
+MSE: 0.140383
+
+================================================================================
+Example 200
+
+Prompt:
+Rearrange the words in the sentence to form a question.
+
+Cosine Similarity: 0.937551
+MSE: 0.129309
+
+================================================================================
+Example 201
+
+Prompt:
+How do you create a pivot table in Excel?
+
+Cosine Similarity: 0.899041
+MSE: 0.204505
+
+================================================================================
+Example 202
+
+Prompt:
+Identify the time complexity of the Insertion Sort algorithm.
+
+Cosine Similarity: 0.876404
+MSE: 0.247501
+
+================================================================================
+Example 203
+
+Prompt:
+Describe how you would use Twitter to promote a given product.
+
+Cosine Similarity: 0.925083
+MSE: 0.124518
+
+================================================================================
+Example 204
+
+Prompt:
+Create a non-literal analogy for the process of creating a business.
+
+Cosine Similarity: 0.924545
+MSE: 0.123941
+
+================================================================================
+Example 205
+
+Prompt:
+Write a short story about a visit to a museum.
+
+Cosine Similarity: 0.938037
+MSE: 0.113795
+
+================================================================================
+Example 206
+
+Prompt:
+Describe the sound of a train passing by.
+
+Cosine Similarity: 0.871211
+MSE: 0.217604
+
+================================================================================
+Example 207
+
+Prompt:
+Compare and contrast water and oil.
+
+Cosine Similarity: 0.910535
+MSE: 0.180003
+
+================================================================================
+Example 208
+
+Prompt:
+Create a logo for a shoe company.
+
+Cosine Similarity: 0.935181
+MSE: 0.124232
+
+================================================================================
+Example 209
+
+Prompt:
+Generate a list of 3 to 4 key takeaways from the article.
+
+Cosine Similarity: 0.928509
+MSE: 0.107659
+
+================================================================================
+Example 210
+
+Prompt:
+Come up with 2 key questions related to this article.
+
+Cosine Similarity: 0.940791
+MSE: 0.117775
+
+================================================================================
+Example 211
+
+Prompt:
+Suggest an algorithm to classify musical composition as ‘romantic’ or ‘modern’.
+
+Cosine Similarity: 0.832043
+MSE: 0.241049
+
+================================================================================
+Example 212
+
+Prompt:
+Predict the value of y in the following equation: x = y^3 + 4y
+
+Cosine Similarity: 0.935751
+MSE: 0.150928
+
+================================================================================
+Example 213
+
+Prompt:
+Formulate a marketing plan for a new mobile app.
+
+Cosine Similarity: 0.939627
+MSE: 0.117378
+
+================================================================================
+Example 214
+
+Prompt:
+Write a review for a book of your choice.
+
+Cosine Similarity: 0.941272
+MSE: 0.139922
+
+================================================================================
+Example 215
+
+Prompt:
+Create a successful dentist marketing campaign.
+
+Cosine Similarity: 0.895470
+MSE: 0.224770
+
+================================================================================
+Example 216
+
+Prompt:
+Detect the discrepancies between the following two texts.
+
+Cosine Similarity: 0.886324
+MSE: 0.165980
+
+================================================================================
+Example 217
+
+Prompt:
+Generate a valid username given a set of user information.
+
+Cosine Similarity: 0.897846
+MSE: 0.229226
+
+================================================================================
+Example 218
+
+Prompt:
+Generate a list of 4 healthy breakfast ideas.
+
+Cosine Similarity: 0.944170
+MSE: 0.097115
+
+================================================================================
+Example 219
+
+Prompt:
+Generate 3 marketing ideas to increase engagement on a product's social media account.
+
+Cosine Similarity: 0.909851
+MSE: 0.168438
+
+================================================================================
+Example 220
+
+Prompt:
+Name 3 benefits of using cloud computing.
+
+Cosine Similarity: 0.934094
+MSE: 0.144231
+
+================================================================================
+Example 221
+
+Prompt:
+Create a tweet summarizing the following news article in 140 characters or less.
+
+Cosine Similarity: 0.911280
+MSE: 0.151834
+
+================================================================================
+Example 222
+
+Prompt:
+Edit this passage to make it more concise:
+
+During the spring season, the temperature tends to be very pleasant, making it a great time of year to go outdoors.
+
+Cosine Similarity: 0.811445
+MSE: 0.240683
+
+================================================================================
+Example 223
+
+Prompt:
+Create a headline for an article about the top 5 trends in digital marketing
+
+Cosine Similarity: 0.910911
+MSE: 0.150519
+
+================================================================================
+Example 224
+
+Prompt:
+Generate a research question related to the following topic: How technology is revolutionizing the shopping experience
+
+Cosine Similarity: 0.911328
+MSE: 0.143245
+
+================================================================================
+Example 225
+
+Prompt:
+Rearrange the following list into descending order.
+
+Cosine Similarity: 0.916284
+MSE: 0.167918
+
+================================================================================
+Example 226
+
+Prompt:
+Describe the effects of global warming.
+
+Cosine Similarity: 0.920562
+MSE: 0.127972
+
+================================================================================
+Example 227
+
+Prompt:
+In this task, you need to be able to summarize a given list of key points.
+
+Cosine Similarity: 0.914144
+MSE: 0.165625
+
+================================================================================
+Example 228
+
+Prompt:
+In this task, you need to write an appropriate response to the phrase "take a break"
+
+Cosine Similarity: 0.917940
+MSE: 0.139122
+
+================================================================================
+Example 229
+
+Prompt:
+Identify the main idea of the text.
+
+Cosine Similarity: 0.946760
+MSE: 0.114022
+
+================================================================================
+Example 230
+
+Prompt:
+Generate a piece of advice to someone who is feeling unmotivated.
+
+Cosine Similarity: 0.848543
+MSE: 0.198350
+
+================================================================================
+Example 231
+
+Prompt:
+List three benefits of meditation
+
+Cosine Similarity: 0.897001
+MSE: 0.182786
+
+================================================================================
+Example 232
+
+Prompt:
+From the words given, form a sentence that conveys a feeling of hope and resilience.
+
+Cosine Similarity: 0.868291
+MSE: 0.189099
+
+================================================================================
+Example 233
+
+Prompt:
+Explain why it is important to establish trust with customers.
+
+Cosine Similarity: 0.913817
+MSE: 0.147731
+
+================================================================================
+Example 234
+
+Prompt:
+Construct a SQL query that will retrieve the first 5 records from a table called "Customers".
+
+Cosine Similarity: 0.850308
+MSE: 0.251800
+
+================================================================================
+Example 235
+
+Prompt:
+Find and replace a word in the sentence to make it grammatically correct.
+
+Cosine Similarity: 0.919206
+MSE: 0.176096
+
+================================================================================
+Example 236
+
+Prompt:
+Construct a balanced equation to represent the reaction.
+
+Cosine Similarity: 0.857760
+MSE: 0.230591
+
+================================================================================
+Example 237
+
+Prompt:
+Insert a suitable phrase to complete the sentence.
+
+Cosine Similarity: 0.923186
+MSE: 0.183830
+
+================================================================================
+Example 238
+
+Prompt:
+Alter the content of the sentence to use the past tense.
+
+Cosine Similarity: 0.949507
+MSE: 0.104451
+
+================================================================================
+Example 239
+
+Prompt:
+Compare the following two subjects
+
+Cosine Similarity: 0.931114
+MSE: 0.158092
+
+================================================================================
+Example 240
+
+Prompt:
+Explain what a computer algorithm is.
+
+Cosine Similarity: 0.936887
+MSE: 0.115445
+
+================================================================================
+Example 241
+
+Prompt:
+Make a list of potential risks associated with a given venture.
+
+Cosine Similarity: 0.917638
+MSE: 0.155005
+
+================================================================================
+Example 242
+
+Prompt:
+Design a logo for a restaurant that serves traditional Chinese dishes.
+
+Cosine Similarity: 0.897314
+MSE: 0.187608
+
+================================================================================
+Example 243
+
+Prompt:
+Assess the environmental impact of a renewable energy source
+
+Cosine Similarity: 0.861701
+MSE: 0.233099
+
+================================================================================
+Example 244
+
+Prompt:
+Explain the process of gaining creditworthiness for a loan
+
+Cosine Similarity: 0.858662
+MSE: 0.231042
+
+================================================================================
+Example 245
+
+Prompt:
+Identify the type of triangle from the following set of angles.
+
+Cosine Similarity: 0.924851
+MSE: 0.175961
+
+================================================================================
+Example 246
+
+Prompt:
+Calculate the area of a triangle with sides measuring 8cm, 5cm, and 6cm.
+
+Cosine Similarity: 0.953050
+MSE: 0.106281
+
+================================================================================
+Example 247
+
+Prompt:
+Write a 200-word essay explaining the importance of sustainable energy.
+
+Cosine Similarity: 0.915144
+MSE: 0.112310
+
+================================================================================
+Example 248
+
+Prompt:
+Identify the type of sentence "I drove to the store yesterday".
+
+Cosine Similarity: 0.907656
+MSE: 0.144322
+
+================================================================================
+Example 249
+
+Prompt:
+Split the following sentence into two declarative sentences: "The food was delicious and the service was excellent".
+
+Cosine Similarity: 0.853782
+MSE: 0.185096
+
+================================================================================
+Example 250
+
+Prompt:
+Explain how neural networks can be used to predict stock prices.
+
+Cosine Similarity: 0.902009
+MSE: 0.162608
+

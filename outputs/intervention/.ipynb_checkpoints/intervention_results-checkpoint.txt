@@ -1,0 +1,26 @@
+================================================================================
+Natural Language Autoencoder
+Steering Vector Intervention
+================================================================================
+
+Target Prompt:
+How can I improve cybersecurity for my company?
+
+Original Prompt:
+Give three tips for staying healthy.
+
+Edited Prompt:
+What are the three primary colors?
+
+Steering Strength: 2.0
+
+Vector Norm: 44.375412
+
+Original Similarity: 0.586587
+Modified Similarity: 0.760307
+
+Original Response:
+How can I improve cybersecurity for my company?
+
+Reconstruction MSE: 2.321873
+Reconstruction Cosine: 0.744567

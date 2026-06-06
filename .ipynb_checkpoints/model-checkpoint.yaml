@@ -1,0 +1,5 @@
+activation_layer: -1
+pooling: mean
+loss:
+  mse_weight: 1.0
+  cosine_weight: 1.0

@@ -1,0 +1,5 @@
+NLA Evaluation Results
+==================================================
+Average Loss: 0.257022
+Average Cosine Similarity: 0.908945
+Average MSE: 0.165967
